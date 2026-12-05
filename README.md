@@ -1,6 +1,6 @@
 # Maruša Konečnik
 
-**Senior Infrastructure Engineer** at Bird Buddy.
+**Senior Infrastructure Engineer**
 
 Focus: cost optimisation · AI-assisted infrastructure
 
